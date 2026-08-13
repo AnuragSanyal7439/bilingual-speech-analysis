@@ -1,0 +1,7 @@
+librosa
+numpy
+matplotlib
+SpeechRecognition
+python-docx
+soundfile
+Pillow

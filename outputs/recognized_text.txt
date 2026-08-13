@@ -1,0 +1,7 @@
+================================
+GOOGLE SPEECH RECOGNITION OUTPUT
+================================
+
+ENGLISH SPEECH: hello my name is Anurag sanyal I am studying Computer Science Engineering at SRM Institute of Science and Technology I am interested in technology coding and learning new things in my free time I like listening to music and spending time with my friends my current goal is to complete my studies well improve my skills and get a good job in future and namaskar
+
+BENGALI SPEECH: ভালো লাগে এবং খালি সময় আমি গান শুনি বন্ধুদের সাথে কথা বলি এবং মায়ের সাথে ঘুরতে যাই এখন আমার লক্ষ্য হলো ভালোভাবে পড়াশোনা শেষ করা এবং ভবিষ্যতে একটি ভালো চাকরি পাওয়া
